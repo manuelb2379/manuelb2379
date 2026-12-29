@@ -3,6 +3,15 @@
 Vengo dalla contabilità e dai gestionali, e da settembre 2026 mi sto formando come **Full-Stack Developer** in EPICODE.
 Ho completato la parte frontend, ora inizio il backend.
 
+## Chi sono
+
+- 📊 **Dalla contabilità al codice:** ho lavorato oltre 3 anni in uno studio di commercialisti, tra prima nota, fatture, IVA e riconciliazioni bancarie. Lì ho capito quanto un buon software semplifica il lavoro, e ora voglio costruirlo io.
+- 🗣️ **Conosco chi usa i gestionali ogni giorno:** so tradurre le sue esigenze in requisiti concreti.
+- 🍳 **Lavoro in team e sotto pressione:** prima ancora, quasi 6 anni come responsabile di cucina.
+- 🎯 **Cosa cerco:** un primo ruolo da sviluppatore junior, frontend o full-stack, a Roma, da remoto o ibrido.
+
+## Tecnologie
+
 **Uso:** JavaScript · React · Redux Toolkit · React Router · Bootstrap · Sass · HTML · CSS · Git
 
 **Sto approfondendo:** TypeScript · backend
